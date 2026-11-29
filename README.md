@@ -1,2 +1,2 @@
 # stargazers-log
-A log of repositories I've started
+A log of repositories I've starred
